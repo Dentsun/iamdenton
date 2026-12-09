@@ -111,7 +111,7 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .stage-dates { font-family: var(--mono); font-size: 12px; line-height: 18px; color: var(--faint); }
 .stage-role { font-size: 15px; line-height: 22px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stage-role.small { font-size: 13px; }
-.stage-desc { font-size: 14px; line-height: 1.6; color: var(--muted); }
+.stage-desc { font-size: 14px; line-height: 1.6; color: var(--muted); white-space: pre-line; }
 .stage-desc.small { font-size: 13px; }
 
 /* ---------- project calendar ---------- */

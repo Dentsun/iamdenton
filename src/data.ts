@@ -77,13 +77,13 @@ export const work: Role[] = [
         current: true,
         marker: '← 晋升 · PROMOTED 2026.05',
         description:
-          "Promoted when Movmint launched stablecoin FX on the platform I'd helped build. Built it from zero: locked quotes, on-chain settlement, a double-entry ledger and reconciliation, shipped agent-first on Claude Code.",
+          'Promoted when Movmint started a digital asset to fiat FX. Built it from zero: locked quotes, on-chain settlement, a double-entry ledger, reconciliation and even a pilot stablecoin program.',
       },
       {
         dates: '2024.01 — 2026.05',
         role: 'Software Engineer',
         description:
-          'Led the offline CBDC payment system: a Flutter wallet, Node.js services on Kubernetes, and JavaCard applets that sign payments with ECDSA, no network needed. Paused for my final year at UBC, then came back full time.',
+          'Led the offline CBDC payment system: a Flutter wallet, Node.js services on Kubernetes, CBDC integration and JavaCard applets that sign payments with ECDSA, no network needed. Two production client demos in one year.',
       },
     ],
   },
@@ -106,7 +106,8 @@ export const work: Role[] = [
       {
         dates: '2022.01 — 2022.09',
         role: 'Software Developer Co-op',
-        description: 'Cut model calculation time 5× by parallelizing calls to the decision engines.',
+        description:
+          'Built out new features to support more complex scenarios for clients.\nOptimized calculation time 5× by parallelizing calls to the decision engines.',
       },
     ],
   },
