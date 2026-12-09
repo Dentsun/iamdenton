@@ -68,22 +68,21 @@ export const profile = {
 export const work: Role[] = [
   {
     company: 'Movmint',
-    subtitle: 'Vancouver fintech building digital-currency payment infrastructure · 2024 — now',
+    subtitle: 'Vancouver fintech building digital-currency payment infrastructure · 2024 — 2026',
     wide: true,
     stages: [
       {
-        dates: '2026.05 — NOW',
+        dates: '2026.01 — 2026.12',
         role: 'Founding Engineer',
-        current: true,
-        marker: '← 晋升 · PROMOTED 2026.05',
+        marker: '← 晋升 · PROMOTED 2026.01',
         description:
           'Promoted when Movmint started a digital asset to fiat FX. Built it from zero: locked quotes, on-chain settlement, a double-entry ledger, reconciliation and even a pilot stablecoin program.',
       },
       {
-        dates: '2024.01 — 2026.05',
+        dates: '2024.01 — 2026.01',
         role: 'Software Engineer',
         description:
-          'Led the offline CBDC payment system: a Flutter wallet, Node.js services on Kubernetes, CBDC integration and JavaCard applets that sign payments with ECDSA, no network needed. Two production client demos in one year.',
+          'Led the offline CBDC payment system: a Flutter wallet, Node.js services on Kubernetes, CBDC integration and JavaCard applets that sign payments with ECDSA, no network needed. Three pilot demos to central banks in one year.',
       },
     ],
   },
