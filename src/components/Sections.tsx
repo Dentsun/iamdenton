@@ -32,12 +32,12 @@ export function Masthead({ year }: { year: number }) {
         <span>NOTEBOOK · {year}</span>
         <span>手账 — {profile.location}</span>
       </div>
+      <div className="masthead-text">
+        <SectionHeader cn="简介" en="ABOUT" />
+        <h1>{profile.name}</h1>
+      </div>
       <div className="masthead-main">
-        <div className="masthead-text">
-          <SectionHeader cn="简介" en="ABOUT" />
-          <h1>{profile.name}</h1>
-          <p className="blurb">{profile.blurb}</p>
-        </div>
+        <p className="blurb">{profile.blurb}</p>
         <div className="tiles">
           <Tile char="中" color="#C0392B" label="Red dragon mahjong tile" className="tile-red" />
           <Tile char="發" color="#1E7A46" label="Green dragon mahjong tile" className="tile-green" />
