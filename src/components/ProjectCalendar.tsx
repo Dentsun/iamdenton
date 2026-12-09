@@ -112,7 +112,7 @@ function PostageStamp({ stamp, row, col, postmark, alt }: { stamp: Stamp; row: n
 
 export function ProjectCalendar({ view }: { view: CalendarView }) {
   return (
-    <section className="section" aria-label="Projects">
+    <section className="section projects" aria-label="Projects">
       <SectionHeader cn="项目" en="PROJECTS">
         <span className="month">
           {view.monthCn} <span className="month-en">{view.monthEn} {view.year}</span>

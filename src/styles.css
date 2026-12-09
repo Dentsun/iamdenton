@@ -150,8 +150,8 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .project-desc strong { font-weight: 700; color: var(--ink); }
 .project-stack { font-family: var(--mono); font-size: 11px; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.stamp-slot { margin: 38px 12px 12px; display: flex; justify-content: center; align-items: center; }
-.stamp-wrap { position: relative; width: 100%; max-width: 132px; }
+.stamp-slot { margin: 38px 8px 12px; display: flex; justify-content: center; align-items: center; }
+.stamp-wrap { position: relative; width: 100%; max-width: 140px; }
 /* The perforated edge and its shadow live on a layer behind the stamp, so the
    caption text is never inside a CSS filter (rotated, filtered text can drop
    out while Chrome repaints during scroll). */
@@ -183,7 +183,8 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .postmark-date { font-size: 10px; font-weight: 500; }
 
 /* ---------- education + interests ---------- */
-.bottom-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; }
+.bottom-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; margin-top: 28px; }
+.projects { margin-top: 12px; }
 .education { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
 .education > div:first-child { display: flex; flex-direction: column; gap: 6px; }
 .degree { font-size: 15px; font-weight: 500; }
