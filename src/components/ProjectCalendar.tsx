@@ -44,7 +44,7 @@ function PostageStamp({ stamp, row, col, postmark, alt }: { stamp: Stamp; row: n
         <div className="stamp">
           <div className="stamp-inner">
             {stamp.photo ? (
-              <img className="stamp-photo" src={asset(stamp.photo)} alt={stamp.en.toLowerCase()} loading="lazy" />
+              <img className="stamp-photo" src={asset(stamp.photo)} alt={stamp.photoAlt ?? stamp.en.toLowerCase()} loading="lazy" />
             ) : (
               <div className="stamp-photo stamp-photo-empty" aria-hidden="true">
                 <Icon name={stamp.ink} size={40} strokeWidth={1.2} />
