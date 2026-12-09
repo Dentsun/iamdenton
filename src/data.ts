@@ -53,7 +53,7 @@ export const profile = {
   name: 'Denton Sun',
   location: 'VANCOUVER, BC',
   blurb:
-    "Founding engineer at Movmint, where I built a stablecoin FX product on top of the offline CBDC payment system I helped build. On my own time I'm building the rails for agentic payments: Drizzle and Pour, a card issuer processor that settles in USDC; Allowance, a spending gateway that keeps AI agents inside their owner's limits; and Shop3, a storefront agents can shop. I work agent-first with Claude Code and MCP, and I'm always down to chat about tech, projects, or honestly whatever.",
+    "Software engineer working where money meets code. I've built on-chain settlement and smart contracts, payment systems, double-entry ledgers and reconciliation, from offline digital-currency payments to stablecoin FX. Lately I've been playing with agentic payments: a card issuer processor that settles in USDC, a spending gateway that keeps AI agents inside their limits, and a storefront built for agents to shop. I build agent-first with Claude Code and MCP, and I'm always down to chat about tech, projects, or honestly whatever.",
   links: [
     { label: 'dentonjdsun@gmail.com', href: 'mailto:dentonjdsun@gmail.com' },
     { label: 'LinkedIn ↗', href: 'https://linkedin.com/in/dentonjdsun/' },
