@@ -61,7 +61,7 @@ export const profile = {
     { label: 'dentonjdsun@gmail.com', href: 'mailto:dentonjdsun@gmail.com' },
     { label: 'LinkedIn ↗', href: 'https://linkedin.com/in/dentonjdsun/' },
     { label: 'GitHub ↗', href: 'https://github.com/Dentsun' },
-    { label: 'Résumé (PDF)', href: 'Denton_Sun_Resume.pdf' },
+    { label: 'Resume (PDF)', href: 'Denton_Sun_Resume.pdf' },
   ] as Link[],
 };
 
