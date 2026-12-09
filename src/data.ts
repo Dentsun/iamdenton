@@ -33,12 +33,15 @@ export interface Project {
   /** File name in public/images/, e.g. "drizzle.png". Leave out until you have one. */
   image?: string;
   imageAlt?: string;
+  /** A short muted demo loop in public/assets/ (16:9). Shown instead of the image. */
+  video?: { src: string; poster: string; label: string };
 }
 
 export interface Stamp {
   cn: string;
   en: string;
-  value: string;
+  /** Optional small number after the caption, like a postage value. */
+  value?: string;
   ink: InkIcon;
   /** File name in public/images/. Leave out until you have one. */
   photo?: string;
@@ -116,6 +119,7 @@ export const projects: Project[] = [
     summary: 'A card issuer processor that settles in USDC.',
     detail: 'Approves each tap in real time on a double-entry ledger, then clears and settles the day on-chain.',
     stack: ['GO', 'gRPC', 'KAFKA', 'TEMPORAL', 'ISO 8583'],
+    video: { src: 'drizzle-tour.webm', poster: 'drizzle-tour-poster.jpg', label: 'Drizzle and Pour demo: account balance and sub-accounts' },
   },
   {
     title: 'Allowance',
@@ -123,6 +127,7 @@ export const projects: Project[] = [
     summary: 'A spending gateway for AI agents.',
     detail: "Each agent gets a USDC wallet and an optional card, under owner limits the model can't talk its way past.",
     stack: ['GO', 'POSTGRES', 'MCP', 'x402', 'SOLIDITY'],
+    video: { src: 'allowance-tour.webm', poster: 'allowance-tour-poster.jpg', label: 'Allowance demo: agent wallets, cards and spending rules' },
   },
   {
     title: 'Shop3',
@@ -130,15 +135,16 @@ export const projects: Project[] = [
     summary: 'A storefront built for AI agents.',
     detail: 'Clothing by card through one-time tokens, NFTs in USDC over x402, and every order made exactly once.',
     stack: ['GO', 'POSTGRES', 'MCP', 'x402', 'SOLIDITY'],
+    video: { src: 'shop3-tour.webm', poster: 'shop3-tour-poster.jpg', label: 'Shop3 demo: storefront and a paid receipt' },
   },
 ];
 
 export const stamps: Record<string, Stamp> = {
-  clark: { cn: 'Clark', en: '2 YRS', value: '20', ink: 'cat', tilt: 3, photo: 'stamp-life.jpg', photoAlt: 'Clark, an orange cat, looking into the camera' },
-  cooking: { cn: '烹饪', en: 'COOKING', value: '80', ink: 'cooking', tilt: 2, inkAt: { top: -18, left: -13 }, photo: 'stamp-cooking.jpg', photoAlt: 'A plate of Taiwanese popcorn chicken with fried basil' },
-  tennis: { cn: '网球', en: 'TENNIS', value: '60', ink: 'tennis', tilt: -2, photo: 'stamp-tennis.jpg', photoAlt: 'A racket leaning on the net of a sunny tennis court' },
-  golf: { cn: '高尔夫', en: 'GOLF', value: '50', ink: 'golf', tilt: -3, postmark: true, photo: 'stamp-golf.jpg', photoAlt: 'A golf course pond under a blue autumn sky' },
-  bindi: { cn: 'Bindi', en: '1 YR', value: '90', ink: 'cat', tilt: -1.5, inkAt: { top: 41, left: -12 }, photo: 'stamp-cat.jpg', photoAlt: 'Bindi, a tortoiseshell cat, in a wizard robe mid-wink' },
+  clark: { cn: 'Clark', en: '2 YRS OLD', ink: 'cat', tilt: 3, photo: 'stamp-life.jpg', photoAlt: 'Clark, an orange cat, looking into the camera' },
+  cooking: { cn: '烹饪', en: 'POPCORN CHICKEN', ink: 'cooking', tilt: 2, inkAt: { top: -18, left: -13 }, photo: 'stamp-cooking.jpg', photoAlt: 'A plate of Taiwanese popcorn chicken with fried basil' },
+  tennis: { cn: '网球', en: 'Tennis, sunburnt', ink: 'tennis', tilt: -2, photo: 'stamp-tennis.jpg', photoAlt: 'A racket leaning on the net of a sunny tennis court' },
+  golf: { cn: '高尔夫', en: 'shot 50 on 9', ink: 'golf', tilt: -3, postmark: true, photo: 'stamp-golf.jpg', photoAlt: 'A golf course pond under a blue autumn sky' },
+  bindi: { cn: 'Bindi', en: '1 YR OLD', ink: 'cat', tilt: -1.5, inkAt: { top: 41, left: -12 }, photo: 'stamp-cat.jpg', photoAlt: 'Bindi, a tortoiseshell cat, in a wizard robe mid-wink' },
 };
 
 /**

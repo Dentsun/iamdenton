@@ -138,7 +138,7 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
   position: absolute; top: -9px; left: 50%; width: 76px; height: 18px; margin-left: -38px;
   background: rgba(184, 56, 42, 0.16); transform: rotate(-2deg);
 }
-.project-image { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; display: block; background: #e9e1d2; }
+.project-image { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #e9e1d2; border: 1px solid #e2d9c6; }
 .project-image-empty {
   display: flex; align-items: center; justify-content: center; padding: 12px;
   background-color: #ece4d5;

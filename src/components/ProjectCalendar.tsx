@@ -1,18 +1,53 @@
+import { useEffect, useState } from 'react';
 import { calendarLayout, projects, stamps, type Project, type Stamp } from '../data';
 import type { CalendarView } from '../calendar';
 import { Icon } from './Icons';
 import { SectionHeader } from './Sections';
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}images/${file}`;
+const media = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`;
+
+/** True when the visitor asked their system for less motion. */
+function useReducedMotion() {
+  const query = '(prefers-reduced-motion: reduce)';
+  const [reduced, setReduced] = useState(() => window.matchMedia?.(query).matches ?? false);
+  useEffect(() => {
+    const mq = window.matchMedia?.(query);
+    if (!mq) return;
+    const onChange = () => setReduced(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
+  return reduced;
+}
 const WEEKDAYS: [string, string][] = [
   ['周一', 'MON'], ['周二', 'TUE'], ['周三', 'WED'], ['周四', 'THU'], ['周五', 'FRI'], ['周六', 'SAT'], ['周日', 'SUN'],
 ];
 
 function ProjectCard({ project, row, col }: { project: Project; row: number; col: number }) {
+  const reducedMotion = useReducedMotion();
   return (
     <article className="pinned project" lang="en" style={{ gridColumn: `${col} / span 2`, gridRow: row + 1 }}>
       <span className="tape" aria-hidden="true" />
-      {project.image ? (
+      {project.video ? (
+        <video
+          className="project-image"
+          src={media(project.video.src)}
+          poster={media(project.video.poster)}
+          aria-label={project.video.label}
+          // React sets `muted` as a property only; mobile Safari needs it set
+          // before playback for autoplay to be allowed.
+          ref={(el) => {
+            if (el) el.defaultMuted = el.muted = true;
+          }}
+          muted
+          loop
+          playsInline
+          autoPlay={!reducedMotion}
+          controls={reducedMotion}
+          preload={reducedMotion ? 'none' : 'auto'}
+        />
+      ) : project.image ? (
         <img className="project-image" src={asset(project.image)} alt={project.imageAlt ?? project.title} loading="lazy" />
       ) : (
         <div className="project-image project-image-empty" aria-hidden="true">
@@ -59,7 +94,7 @@ function PostageStamp({ stamp, row, col, postmark, alt }: { stamp: Stamp; row: n
             )}
             <div className="stamp-caption">
               <span lang={/[一-鿿]/.test(stamp.cn) ? 'zh-Hans' : 'en'} className="stamp-cn">{stamp.cn}</span>
-              <span className="stamp-en">{stamp.en} · {stamp.value}</span>
+              <span className="stamp-en">{stamp.value ? `${stamp.en} · ${stamp.value}` : stamp.en}</span>
             </div>
           </div>
           {stamp.postmark && (
