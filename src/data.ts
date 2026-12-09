@@ -154,8 +154,8 @@ export const calendarLayout: Placement[] = [
   { kind: 'stamp', key: 'clark', row: 1, col: 3 },
   { kind: 'project', index: 1, row: 1, col: 4 },
   { kind: 'stamp', key: 'cooking', row: 1, col: 6 },
-  { kind: 'project', index: 2, row: 2, col: 2 },
-  { kind: 'stamp', key: 'tennis', row: 2, col: 4 },
+  { kind: 'stamp', key: 'tennis', row: 2, col: 2 },
+  { kind: 'project', index: 2, row: 2, col: 3 },
   { kind: 'stamp', key: 'bindi', row: 2, col: 5 },
   { kind: 'stamp', key: 'golf', row: 2, col: 7 },
 ];
