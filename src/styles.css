@@ -61,8 +61,14 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .masthead-text { display: flex; flex-direction: column; gap: 18px; }
 .masthead h1 { font-family: var(--serif); font-weight: 900; font-size: 88px; line-height: 0.95; letter-spacing: -0.01em; }
 .blurb { flex: 1 1 520px; max-width: 680px; font-size: 17px; line-height: 1.7; color: var(--text); }
-.contact { flex: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; min-width: 200px; }
-.contact a { align-self: flex-start; }
+.contact {
+  flex: none; display: flex; flex-direction: column; gap: 12px; min-width: 210px;
+  padding: 16px 18px; border: 1.5px solid var(--accent); background: var(--card);
+}
+.contact-label { display: inline-flex; align-items: baseline; gap: 8px; color: var(--accent); }
+.contact-cn { font-family: var(--serif); font-size: 20px; font-weight: 900; line-height: 1; }
+.contact-en { font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; font-weight: 500; }
+.contact a { align-self: flex-start; font-size: 16px; font-weight: 500; border-bottom: 1.5px solid var(--accent); }
 
 .tiles { flex: none; align-self: center; position: relative; width: 236px; height: 230px; }
 .tile {

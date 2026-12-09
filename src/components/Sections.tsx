@@ -43,6 +43,10 @@ export function Masthead({ year }: { year: number }) {
           <Tile char="發" color="#1E7A46" label="Green dragon mahjong tile" className="tile-green" />
         </div>
         <nav aria-label="Contact" className="contact">
+          <span className="contact-label">
+            <span lang="zh-Hans" className="contact-cn">联系</span>
+            <span className="contact-en">CONTACT</span>
+          </span>
           {profile.links.map((l) => (
             <a key={l.href} href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noreferrer">
               {l.label}

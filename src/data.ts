@@ -53,7 +53,7 @@ export const profile = {
   name: 'Denton Sun',
   location: 'VANCOUVER, BC',
   blurb:
-    "Software engineer working where money meets code. I've built on-chain settlement and smart contracts, payment systems, double-entry ledgers and reconciliation, from offline digital-currency payments to stablecoin FX. Lately I've been playing with agentic payments: a card issuer processor that settles in USDC, a spending gateway that keeps AI agents inside their limits, and a storefront built for agents to shop. I build agent-first with Claude Code and MCP, and I'm always down to chat about tech, projects, or honestly whatever.",
+    "Software engineer working where money meets code. I've built on-chain settlement and smart contracts, payment systems, double-entry ledgers and reconciliation, from offline digital-currency payments to stablecoin FX. Lately I've been playing with agentic payments: a card issuer processor that settles in USDC, a spending gateway that keeps AI shoppers contained, and a storefront built with agent shoppers in mind.",
   links: [
     { label: 'dentonjdsun@gmail.com', href: 'mailto:dentonjdsun@gmail.com' },
     { label: 'LinkedIn ↗', href: 'https://linkedin.com/in/dentonjdsun/' },
@@ -131,24 +131,6 @@ export const projects: Project[] = [
     detail: 'Clothing by card through one-time tokens, NFTs in USDC over x402, and every order made exactly once.',
     stack: ['GO', 'POSTGRES', 'MCP', 'x402', 'SOLIDITY'],
   },
-  {
-    title: 'VALORANT Performance Analyzer',
-    summary: 'A performance tracker for VALORANT players.',
-    detail: 'Pulls live matches from the Riot API and charts the stats that decide who wins.',
-    stack: ['PYTHON', 'FLASK', 'PANDAS', 'MATPLOTLIB'],
-  },
-  {
-    title: 'Kaggle Competitions',
-    summary: 'Machine learning competitions on real-world data.',
-    detail: 'Ensembled XGBoost, LightGBM and scikit-learn models for forecasting and disease prediction; top 25%.',
-    stack: ['PYTHON', 'XGBOOST', 'LIGHTGBM', 'PANDAS'],
-  },
-  {
-    title: 'ThoughtSlothAI',
-    summary: 'A mood-detecting journal app for Android.',
-    detail: 'Built at Hack the North; a TensorFlow Lite text classifier reads the mood of each entry.',
-    stack: ['ANDROID', 'TENSORFLOW LITE', 'NLP'],
-  },
 ];
 
 export const stamps: Record<string, Stamp> = {
@@ -160,8 +142,8 @@ export const stamps: Record<string, Stamp> = {
 };
 
 /**
- * Where each project and stamp sits on the three-week calendar.
- * row 1-3 = week; col 1-7 = Monday-Sunday. Projects span two days.
+ * Where each project and stamp sits on the calendar.
+ * row 1-2 = week (see WEEKS in calendar.ts); col 1-7 = Monday-Sunday. Projects span two days.
  */
 export type Placement =
   | { kind: 'project'; index: number; row: number; col: number }
@@ -174,11 +156,8 @@ export const calendarLayout: Placement[] = [
   { kind: 'stamp', key: 'cooking', row: 1, col: 6 },
   { kind: 'project', index: 2, row: 2, col: 2 },
   { kind: 'stamp', key: 'tennis', row: 2, col: 4 },
-  { kind: 'project', index: 3, row: 2, col: 5 },
+  { kind: 'stamp', key: 'bindi', row: 2, col: 5 },
   { kind: 'stamp', key: 'golf', row: 2, col: 7 },
-  { kind: 'project', index: 4, row: 3, col: 1 },
-  { kind: 'stamp', key: 'bindi', row: 3, col: 4 },
-  { kind: 'project', index: 5, row: 3, col: 5 },
 ];
 
 export const education = {

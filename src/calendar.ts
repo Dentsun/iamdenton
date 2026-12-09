@@ -4,7 +4,7 @@ const EN = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT'
 export interface CalendarDay {
   label: string;
   isToday: boolean;
-  row: number; // 1-3
+  row: number; // 1-WEEKS
   col: number; // 1-7, Monday first
 }
 
@@ -16,14 +16,17 @@ export interface CalendarView {
   postmark: string;
 }
 
-/** Three weeks of days, starting on the Monday of the current week. */
+/** Weeks shown on the calendar, starting with the current one. */
+export const WEEKS = 2;
+
+/** WEEKS weeks of days, starting on the Monday of the current week. */
 export function buildCalendar(today: Date = new Date()): CalendarView {
   const now = new Date(today);
   now.setHours(0, 0, 0, 0);
   const start = new Date(now);
   start.setDate(now.getDate() - ((now.getDay() + 6) % 7));
 
-  const dates = Array.from({ length: 21 }, (_, i) => {
+  const dates = Array.from({ length: WEEKS * 7 }, (_, i) => {
     const d = new Date(start);
     d.setDate(start.getDate() + i);
     return d;
