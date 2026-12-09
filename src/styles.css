@@ -63,9 +63,10 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .contact { display: flex; flex-direction: column; gap: 10px; font-size: 15px; min-width: 200px; }
 .contact a { align-self: flex-start; }
 
-.tiles { flex: none; align-self: center; position: relative; width: 196px; height: 330px; }
+.tiles { flex: none; align-self: center; position: relative; width: 236px; height: 230px; }
 .tile {
-  position: absolute; width: 132px; height: 176px; padding: 10px; border-radius: 14px;
+  position: absolute; left: 34px; top: 18px; width: 132px; height: 176px; padding: 10px; border-radius: 14px;
+  transform-origin: 30% 120%;
   background: #fbf7ec; border: 1px solid #d8cfbc;
   box-shadow: 0 7px 0 #2e6b4a, 0 8px 0 1px #24543a, 0 14px 22px rgba(40, 30, 20, 0.22);
 }
@@ -74,8 +75,8 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
   display: flex; align-items: center; justify-content: center;
   font-family: var(--serif); font-weight: 900; font-size: 84px; line-height: 1;
 }
-.tile-red { top: 146px; left: 0; transform: rotate(-9deg); }
-.tile-green { top: 0; right: 0; transform: rotate(4deg); }
+.tile-red { transform: rotate(14deg); }
+.tile-green { transform: rotate(-6deg); }
 
 /* ---------- work ---------- */
 .roles {
@@ -205,7 +206,7 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
   .page { padding: 32px 18px 48px; gap: 44px; }
   .masthead h1 { font-size: 60px; }
   .masthead-main { flex-direction: column; align-items: flex-start; }
-  .tiles { align-self: flex-start; transform: scale(0.8); transform-origin: left top; margin-bottom: -66px; }
+  .tiles { align-self: flex-start; transform: scale(0.8); transform-origin: left top; margin-bottom: -46px; }
   .roles { grid-template-columns: minmax(0, 1fr); }
   .role, .role-wide { grid-column: auto; border-right: 0; border-bottom: 1px solid var(--ink); }
   .role:last-child { border-bottom: 0; }

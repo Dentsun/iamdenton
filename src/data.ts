@@ -43,6 +43,8 @@ export interface Stamp {
   /** File name in public/images/. Leave out until you have one. */
   photo?: string;
   photoAlt?: string;
+  /** Where the round ink stamp sits; defaults to the top-right corner. */
+  inkAt?: { top: number; left: number };
   postmark?: boolean;
   tilt: number;
 }
@@ -151,10 +153,10 @@ export const projects: Project[] = [
 
 export const stamps: Record<string, Stamp> = {
   life: { cn: '生活', en: 'LIFE', value: '20', ink: 'cat', tilt: 3, photo: 'stamp-life.jpg', photoAlt: 'An orange cat looking into the camera' },
-  cooking: { cn: '烹饪', en: 'COOKING', value: '80', ink: 'cooking', tilt: 2, photo: 'stamp-cooking.jpg', photoAlt: 'A plate of Taiwanese popcorn chicken with fried basil' },
+  cooking: { cn: '烹饪', en: 'COOKING', value: '80', ink: 'cooking', tilt: 2, inkAt: { top: -18, left: -13 }, photo: 'stamp-cooking.jpg', photoAlt: 'A plate of Taiwanese popcorn chicken with fried basil' },
   tennis: { cn: '网球', en: 'TENNIS', value: '60', ink: 'tennis', tilt: -2, photo: 'stamp-tennis.jpg', photoAlt: 'A racket leaning on the net of a sunny tennis court' },
   golf: { cn: '高尔夫', en: 'GOLF', value: '50', ink: 'golf', tilt: -3, postmark: true, photo: 'stamp-golf.jpg', photoAlt: 'A golf course pond under a blue autumn sky' },
-  cat: { cn: '猫', en: 'CAT', value: '90', ink: 'cat', tilt: -1.5, photo: 'stamp-cat.jpg', photoAlt: 'A tortoiseshell cat in a wizard robe, mid-wink' },
+  cat: { cn: '猫', en: 'CAT', value: '90', ink: 'cat', tilt: -1.5, inkAt: { top: 41, left: -12 }, photo: 'stamp-cat.jpg', photoAlt: 'A tortoiseshell cat in a wizard robe, mid-wink' },
 };
 
 /**

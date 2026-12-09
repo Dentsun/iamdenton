@@ -38,7 +38,14 @@ function PostageStamp({ stamp, row, col, postmark, alt }: { stamp: Stamp; row: n
   return (
     <div className={`pinned stamp-slot${alt ? ' alt' : ''}`} style={{ gridColumn: col, gridRow: row + 1 }}>
       <div className="stamp-wrap" style={{ transform: `rotate(${stamp.tilt}deg)` }}>
-        <div className="ink" aria-hidden="true" style={{ transform: `rotate(${stamp.tilt * -3}deg)` }}>
+        <div
+          className="ink"
+          aria-hidden="true"
+          style={{
+            transform: `rotate(${stamp.tilt * -3}deg)`,
+            ...(stamp.inkAt && { top: stamp.inkAt.top, left: stamp.inkAt.left, right: 'auto' }),
+          }}
+        >
           <Icon name={stamp.ink} size={26} strokeWidth={1.8} />
         </div>
         <div className="stamp">
