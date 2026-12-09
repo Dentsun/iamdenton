@@ -58,7 +58,7 @@ function PostageStamp({ stamp, row, col, postmark, alt }: { stamp: Stamp; row: n
               </div>
             )}
             <div className="stamp-caption">
-              <span lang="zh-Hans" className="stamp-cn">{stamp.cn}</span>
+              <span lang={/[一-鿿]/.test(stamp.cn) ? 'zh-Hans' : 'en'} className="stamp-cn">{stamp.cn}</span>
               <span className="stamp-en">{stamp.en} · {stamp.value}</span>
             </div>
           </div>

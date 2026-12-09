@@ -152,11 +152,11 @@ export const projects: Project[] = [
 ];
 
 export const stamps: Record<string, Stamp> = {
-  life: { cn: '生活', en: 'LIFE', value: '20', ink: 'cat', tilt: 3, photo: 'stamp-life.jpg', photoAlt: 'An orange cat looking into the camera' },
+  clark: { cn: 'Clark', en: '2 YRS', value: '20', ink: 'cat', tilt: 3, photo: 'stamp-life.jpg', photoAlt: 'Clark, an orange cat, looking into the camera' },
   cooking: { cn: '烹饪', en: 'COOKING', value: '80', ink: 'cooking', tilt: 2, inkAt: { top: -18, left: -13 }, photo: 'stamp-cooking.jpg', photoAlt: 'A plate of Taiwanese popcorn chicken with fried basil' },
   tennis: { cn: '网球', en: 'TENNIS', value: '60', ink: 'tennis', tilt: -2, photo: 'stamp-tennis.jpg', photoAlt: 'A racket leaning on the net of a sunny tennis court' },
   golf: { cn: '高尔夫', en: 'GOLF', value: '50', ink: 'golf', tilt: -3, postmark: true, photo: 'stamp-golf.jpg', photoAlt: 'A golf course pond under a blue autumn sky' },
-  cat: { cn: '猫', en: 'CAT', value: '90', ink: 'cat', tilt: -1.5, inkAt: { top: 41, left: -12 }, photo: 'stamp-cat.jpg', photoAlt: 'A tortoiseshell cat in a wizard robe, mid-wink' },
+  bindi: { cn: 'Bindi', en: '1 YR', value: '90', ink: 'cat', tilt: -1.5, inkAt: { top: 41, left: -12 }, photo: 'stamp-cat.jpg', photoAlt: 'Bindi, a tortoiseshell cat, in a wizard robe mid-wink' },
 };
 
 /**
@@ -169,7 +169,7 @@ export type Placement =
 
 export const calendarLayout: Placement[] = [
   { kind: 'project', index: 0, row: 1, col: 1 },
-  { kind: 'stamp', key: 'life', row: 1, col: 3 },
+  { kind: 'stamp', key: 'clark', row: 1, col: 3 },
   { kind: 'project', index: 1, row: 1, col: 4 },
   { kind: 'stamp', key: 'cooking', row: 1, col: 6 },
   { kind: 'project', index: 2, row: 2, col: 2 },
@@ -177,7 +177,7 @@ export const calendarLayout: Placement[] = [
   { kind: 'project', index: 3, row: 2, col: 5 },
   { kind: 'stamp', key: 'golf', row: 2, col: 7 },
   { kind: 'project', index: 4, row: 3, col: 1 },
-  { kind: 'stamp', key: 'cat', row: 3, col: 4 },
+  { kind: 'stamp', key: 'bindi', row: 3, col: 4 },
   { kind: 'project', index: 5, row: 3, col: 5 },
 ];
 

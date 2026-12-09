@@ -60,7 +60,7 @@ a:hover, a:focus-visible { color: var(--accent); border-color: var(--accent); }
 .masthead-text { display: flex; flex-direction: column; gap: 18px; max-width: 680px; }
 .masthead h1 { font-family: var(--serif); font-weight: 900; font-size: 88px; line-height: 0.95; letter-spacing: -0.01em; }
 .blurb { font-size: 17px; line-height: 1.7; color: var(--text); }
-.contact { display: flex; flex-direction: column; gap: 10px; font-size: 15px; min-width: 200px; }
+.contact { align-self: center; display: flex; flex-direction: column; gap: 10px; font-size: 15px; min-width: 200px; }
 .contact a { align-self: flex-start; }
 
 .tiles { flex: none; align-self: center; position: relative; width: 236px; height: 230px; }
