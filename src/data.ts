@@ -119,7 +119,7 @@ export const projects: Project[] = [
     summary: 'A card issuer processor that settles in USDC.',
     detail: 'Approves each tap in real time on a double-entry ledger, then clears and settles the day on-chain.',
     stack: ['GO', 'gRPC', 'KAFKA', 'TEMPORAL', 'ISO 8583'],
-    video: { src: 'drizzle-tour.webm', poster: 'drizzle-tour-poster.jpg', label: 'Drizzle and Pour demo: account balance and sub-accounts' },
+    video: { src: 'drizzle-tour.webm', poster: 'drizzle-tour-poster.jpg', label: 'Drizzle and Pour demo: balances, sub-accounts, transactions and the ops timeline' },
   },
   {
     title: 'Allowance',
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     summary: 'A spending gateway for AI agents.',
     detail: "Each agent gets a USDC wallet and an optional card, under owner limits the model can't talk its way past.",
     stack: ['GO', 'POSTGRES', 'MCP', 'x402', 'SOLIDITY'],
-    video: { src: 'allowance-tour.webm', poster: 'allowance-tour-poster.jpg', label: 'Allowance demo: agent wallets, cards and spending rules' },
+    video: { src: 'allowance-tour.webm', poster: 'allowance-tour-poster.jpg', label: 'Allowance demo: an agent with its spending limits, USDC wallet, card and checkout profile' },
   },
   {
     title: 'Shop3',
@@ -135,7 +135,7 @@ export const projects: Project[] = [
     summary: 'A storefront built for AI agents.',
     detail: 'Clothing by card through one-time tokens, NFTs in USDC over x402, and every order made exactly once.',
     stack: ['GO', 'POSTGRES', 'MCP', 'x402', 'SOLIDITY'],
-    video: { src: 'shop3-tour.webm', poster: 'shop3-tour-poster.jpg', label: 'Shop3 demo: storefront and a paid receipt' },
+    video: { src: 'shop3-tour.webm', poster: 'shop3-tour-poster.jpg', label: 'Shop3 demo: cat NFTs, goods, the Bag and a paid-out order' },
   },
 ];
 
